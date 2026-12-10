@@ -1,0 +1,26 @@
+{
+  "repo": "wallpaper-engine-full-setup",
+  "product": "Wallpaper Engine Full",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "20-tier-1-1-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "wallpaper-engine",
+    "wallpaper-engine-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "desktop-customization",
+    "live-wallpaper",
+    "steam-tools"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Wallpaper Engine Full Windows Setup",
+  "preview_image": "banner.png",
+  "product_key": "wallpaper-engine"
+}
